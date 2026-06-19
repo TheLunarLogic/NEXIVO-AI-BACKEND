@@ -1,0 +1,69 @@
+services:
+  gateway:
+    image: nginx:alpine
+    ports:
+      - "8000:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - roadmap_service
+      - jobs_service
+      - quiz_service
+      - flowchart_service
+      - teacher_service
+    networks:
+      - nexivo_net
+
+  roadmap_service:
+    build:
+      context: ./ai-curriculum-roadmap-generator
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+      - ./ai-curriculum-roadmap-generator/.env
+    networks:
+      - nexivo_net
+
+  jobs_service:
+    build:
+      context: ./AI-Job-Finding-Assistant
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+      - ./AI-Job-Finding-Assistant/.env
+    networks:
+      - nexivo_net
+
+  quiz_service:
+    build:
+      context: ./AI_powered_Quiz
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+      - ./AI_powered_Quiz/.env
+    networks:
+      - nexivo_net
+
+  flowchart_service:
+    build:
+      context: ./FlowChart_to_code
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+      - ./FlowChart_to_code/.env
+    networks:
+      - nexivo_net
+
+  teacher_service:
+    build:
+      context: ./Virtual Teacher_correct/Voice-Agent-using-LiveKit-and-Gemini-API/backend
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+      - ./Virtual Teacher_correct/Voice-Agent-using-LiveKit-and-Gemini-API/backend/.env.local
+    networks:
+      - nexivo_net
+
+networks:
+  nexivo_net:
+    driver: bridge

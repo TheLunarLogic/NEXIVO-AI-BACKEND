@@ -1,0 +1,36 @@
+# LiveKit core
+livekit
+livekit-agents
+livekit-agents[google,silero,turn-detector]~=1.2
+
+# Google Gemini support
+google-cloud-aiplatform
+google-genai
+google-generativeai
+
+# Vectorstore & embeddings
+chromadb
+langchain>=0.1.0
+langchain_community
+langchain_chroma
+sentence_transformers
+transformers
+tokenizers
+torch
+httpx
+
+# Environment & helpers
+python-dotenv
+
+# LangChain Google Gemini LLM
+langchain-google-genai
+
+# Supabase client
+supabase
+
+# SSE streaming for FastAPI
+sse-starlette
+
+# Optional for web/API interface
+fastapi
+uvicorn

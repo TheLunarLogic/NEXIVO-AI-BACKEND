@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+langchain
+langchain-text-splitters
+langchain-google-genai
+langgraph
+pymupdf
+python-dotenv
+httpx
+numpy
+pytest
+pytest-asyncio
+litellm
+boto3

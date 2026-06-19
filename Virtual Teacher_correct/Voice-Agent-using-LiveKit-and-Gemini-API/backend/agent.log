@@ -1,0 +1,20 @@
+2026-04-25 19:50:05,667 | INFO | livekit.agents | starting worker
+{"message": "starting worker", "level": "INFO", "name": "livekit.agents", "version": "1.2.6", "rtc-version": "1.0.12", "timestamp": "2026-04-25T14:20:05.667019+00:00"}
+2026-04-25 19:50:05,671 | INFO | livekit.agents | initializing job runner
+{"message": "initializing job runner", "level": "INFO", "name": "livekit.agents", "tid": 32000, "timestamp": "2026-04-25T14:20:05.671942+00:00"}
+2026-04-25 19:50:05,672 | INFO | livekit.agents | initializing job runner
+{"message": "initializing job runner", "level": "INFO", "name": "livekit.agents", "tid": 17416, "timestamp": "2026-04-25T14:20:05.672396+00:00"}
+2026-04-25 19:50:05,672 | INFO | livekit.agents | initializing job runner
+{"message": "initializing job runner", "level": "INFO", "name": "livekit.agents", "tid": 22856, "timestamp": "2026-04-25T14:20:05.672693+00:00"}
+2026-04-25 19:50:05,681 | INFO | livekit.agents | initializing job runner
+{"message": "initializing job runner", "level": "INFO", "name": "livekit.agents", "tid": 24228, "timestamp": "2026-04-25T14:20:05.681206+00:00"}
+2026-04-25 19:50:05,682 | INFO | livekit.agents | job runner initialized
+{"message": "job runner initialized", "level": "INFO", "name": "livekit.agents", "tid": 32000, "elapsed_time": 0.01, "timestamp": "2026-04-25T14:20:05.682200+00:00"}
+2026-04-25 19:50:05,683 | INFO | livekit.agents | job runner initialized
+{"message": "job runner initialized", "level": "INFO", "name": "livekit.agents", "tid": 17416, "elapsed_time": 0.01, "timestamp": "2026-04-25T14:20:05.683277+00:00"}
+2026-04-25 19:50:05,684 | INFO | livekit.agents | job runner initialized
+{"message": "job runner initialized", "level": "INFO", "name": "livekit.agents", "tid": 22856, "elapsed_time": 0.0, "timestamp": "2026-04-25T14:20:05.684971+00:00"}
+2026-04-25 19:50:05,685 | INFO | livekit.agents | job runner initialized
+{"message": "job runner initialized", "level": "INFO", "name": "livekit.agents", "tid": 24228, "elapsed_time": 0.0, "timestamp": "2026-04-25T14:20:05.685463+00:00"}
+2026-04-25 19:50:06,418 | INFO | livekit.agents | registered worker
+{"message": "registered worker", "level": "INFO", "name": "livekit.agents", "id": "AW_wLVwEK8wjrh2", "url": "wss://hackerthon-7r9lwiqw.livekit.cloud", "region": "India South", "protocol": 17, "timestamp": "2026-04-25T14:20:06.418277+00:00"}
